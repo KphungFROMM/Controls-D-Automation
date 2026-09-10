@@ -8,7 +8,7 @@ import { ReviewsClient } from "@/components/ReviewsClient";
 export const metadata: Metadata = {
   title: "Reviews",
   description:
-    "Customer ratings and feedback for Controls D Automation PLC, HMI, and SCADA services.",
+    "Customer ratings and feedback for Controls D. Automation PLC, HMI, and SCADA services.",
 };
 
 export const dynamic = "force-dynamic";
@@ -23,7 +23,7 @@ export default async function ReviewsPage() {
       <PageHero
         eyebrow="Reviews"
         title="Customer ratings and feedback"
-        lede="See what clients say about working with Controls D Automation—and share your own experience after a project."
+        lede="See what clients say about working with Controls D. Automation—and share your own experience after a project."
       />
 
       <section className="section">

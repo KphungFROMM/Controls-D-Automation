@@ -25,7 +25,7 @@ export default function ProductsPage() {
       <PageHero
         eyebrow="Products"
         title="Software built for industrial controls teams"
-        lede="Beyond project services, Controls D Automation develops the Konnect line—HMI symbols, Windows commissioning tools, and on-prem plant software your facility can download, trial, and keep."
+        lede="Beyond project services, Controls D. Automation develops the Konnect line—HMI symbols, Windows commissioning tools, and on-prem plant software your facility can download, trial, and keep."
       />
 
       <section className="section pt-0">
@@ -121,7 +121,7 @@ export default function ProductsPage() {
                     </Link>
                   </div>
                 </div>
-                <div className="relative flex min-h-72 flex-col justify-between overflow-hidden bg-gradient-to-br from-navy via-[#14325c] to-royal px-8 py-10 text-white lg:min-h-full">
+                <div className="relative flex min-h-72 flex-col justify-between overflow-hidden bg-gradient-to-br from-navy via-[#0d3249] to-royal px-8 py-10 text-white lg:min-h-full">
                   <div className="pointer-events-none absolute inset-0 circuit-grid opacity-25" />
                   <div className="relative">
                     <Image

@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Case studies and project updates from Controls D Automation—PLC, HMI, SCADA, and migrations.",
+    "Case studies and project updates from Controls D. Automation—PLC, HMI, SCADA, and migrations.",
 };
 
 export default function ProjectsPage() {

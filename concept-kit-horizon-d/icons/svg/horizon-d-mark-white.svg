@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="168" viewBox="0 0 168 168" role="img" aria-label="Controls D. Automation Horizon D icon"><g transform="translate(4 4)"><g aria-label="Horizon D compass and route mark">
+    <path d="M123 117 A56 56 0 1 1 121 39" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/>
+    <path d="M80 11 L89 29 L80 25 L71 29 Z" fill="#FFFFFF"/>
+    <path d="M53 45 H75 C94 45 104 56 104 74 C104 92 94 103 75 103 H53 V92 H59 V56 H53 Z M72 56 V92 H75 C87 92 93 86 93 74 C93 62 87 56 75 56 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+    <circle cx="109" cy="96" r="4.5" fill="#FFFFFF"/>
+    <path d="M29 111 C42 99 55 99 68 111 C81 123 94 123 107 111 C120 99 133 99 146 111" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <path d="M43 125 C54 116 65 116 76 125 C87 134 98 134 109 125 C120 116 131 116 142 125" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  </g></g></svg>

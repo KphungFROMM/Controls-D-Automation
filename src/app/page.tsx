@@ -66,22 +66,27 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="relative isolate overflow-hidden">
+      <section className="relative isolate overflow-hidden border-b-4 border-circuit">
         <div className="absolute inset-0">
           <div
             className="hero-media absolute inset-0 bg-cover bg-center"
             style={{
               backgroundImage:
-                "linear-gradient(120deg, rgba(11,31,58,0.88), rgba(30,75,140,0.55)), url('https://images.unsplash.com/photo-1581092921461-eab62e97a782?auto=format&fit=crop&w=2000&q=80')",
+                "linear-gradient(120deg, rgba(8,26,43,0.94), rgba(20,108,148,0.72)), url('https://images.unsplash.com/photo-1581092921461-eab62e97a782?auto=format&fit=crop&w=2000&q=80')",
             }}
           />
+          <div className="absolute inset-0 horizon-field" />
           <div className="absolute inset-0 circuit-grid opacity-30" />
         </div>
 
         <div className="site-wrap relative grid items-center gap-8 py-10 sm:py-12 lg:grid-cols-[1fr_1.05fr] lg:gap-12 xl:gap-16 lg:py-16">
           <div className="fade-up text-white">
+            <p className="mb-4 inline-flex items-center gap-3 text-sm font-semibold tracking-[0.18em] text-white uppercase">
+              <span className="h-0.5 w-10 bg-sun" aria-hidden="true" />
+              Follow the horizon
+            </p>
             <h1 className="text-3xl !text-white sm:text-4xl lg:text-5xl xl:text-6xl">
-              Controls D Automation
+              Automation engineered to keep production moving
             </h1>
             <p className="mt-3 max-w-2xl text-base text-silver sm:text-lg xl:text-xl">
               Reliable PLC, HMI, and SCADA development, updates, and migrations—built to keep production running.
@@ -100,7 +105,7 @@ export default function HomePage() {
           </div>
 
           <div className="fade-up grid grid-cols-2 gap-3 sm:gap-4" style={{ animationDelay: "120ms" }}>
-            <figure className="relative col-span-2 overflow-hidden rounded-lg border border-white/20 shadow-2xl">
+            <figure className="brand-frame relative col-span-2 overflow-hidden rounded-xl border bg-navy shadow-2xl">
               <Image
                 src="/hero/hmi-operator-panel.webp"
                 alt="Industrial HMI touchscreen showing operator process controls and machine status"
@@ -113,7 +118,7 @@ export default function HomePage() {
                 HMI
               </figcaption>
             </figure>
-            <figure className="relative overflow-hidden rounded-lg border border-white/20 shadow-xl">
+            <figure className="brand-frame relative overflow-hidden rounded-xl border bg-navy shadow-xl">
               <Image
                 src="/hero/plc-control-cabinet.webp"
                 alt="Open electrical control cabinet with DIN-rail PLC modules, I/O cards, and wiring"
@@ -125,7 +130,7 @@ export default function HomePage() {
                 PLC
               </figcaption>
             </figure>
-            <figure className="relative overflow-hidden rounded-lg border border-white/20 shadow-xl">
+            <figure className="brand-frame relative overflow-hidden rounded-xl border bg-navy shadow-xl">
               <Image
                 src="/hero/scada-process-screen.webp"
                 alt="SCADA monitor displaying industrial process schematic with tanks, pumps, and live values"
@@ -149,7 +154,7 @@ export default function HomePage() {
               Control system engineering, not a general contracting layer
             </h2>
             <p className="lede mt-4">
-              Controls D Automation designs, programs, and supports the PLC, HMI, and SCADA systems that keep production and process facilities running. We work directly in the controller code and the interface—on Rockwell Automation, GE, and Keyence platforms—for teams that need a system they can maintain long after we leave the site.
+              Controls D. Automation designs, programs, and supports the PLC, HMI, and SCADA systems that keep production and process facilities running. We work directly in the controller code and the interface—on Rockwell Automation, GE, and Keyence platforms—for teams that need a system they can maintain long after we leave the site.
             </p>
           </Reveal>
         </div>
@@ -251,7 +256,7 @@ export default function HomePage() {
                     </Link>
                   </div>
                 </div>
-                <div className="relative flex min-h-64 flex-col justify-between overflow-hidden bg-gradient-to-br from-navy via-[#14325c] to-royal px-6 py-8 text-white lg:min-h-full">
+                <div className="relative flex min-h-64 flex-col justify-between overflow-hidden bg-gradient-to-br from-navy via-[#0d3249] to-royal px-6 py-8 text-white lg:min-h-full">
                   <div className="pointer-events-none absolute inset-0 circuit-grid opacity-25" />
                   <div className="relative">
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-silver">

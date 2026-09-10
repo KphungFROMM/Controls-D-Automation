@@ -205,7 +205,7 @@ export default function SoftwarePricingPage() {
       <section className="section pt-0">
         <div className="site-wrap">
           <Reveal>
-            <article className="rounded-xl bg-gradient-to-br from-navy via-[#14325c] to-royal px-6 py-8 text-white sm:px-8">
+            <article className="rounded-xl bg-gradient-to-br from-navy via-[#0d3249] to-royal px-6 py-8 text-white sm:px-8">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-silver">
                 Best value
               </p>

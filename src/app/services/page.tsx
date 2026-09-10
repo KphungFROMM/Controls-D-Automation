@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "PLC, HMI, SCADA, system integration, commissioning, diagnostics, maintenance, and migration services from Controls D Automation.",
+    "PLC, HMI, SCADA, system integration, commissioning, diagnostics, maintenance, and migration services from Controls D. Automation.",
 };
 
 export default function ServicesPage() {

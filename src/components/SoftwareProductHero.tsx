@@ -88,7 +88,7 @@ export function SoftwareProductHero({ product }: Props) {
                   />
                 </div>
               ) : (
-                <div className="relative flex aspect-[16/10] flex-col justify-end bg-gradient-to-br from-navy via-[#14325c] to-royal p-8">
+                <div className="relative flex aspect-[16/10] flex-col justify-end bg-gradient-to-br from-navy via-[#0d3249] to-royal p-8">
                   <Image
                     src="/software/branding/logo-mark.png"
                     alt=""

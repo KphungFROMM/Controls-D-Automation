@@ -33,7 +33,7 @@ export function SoftwareProductCard({ product }: { product: SoftwareProduct }) {
           ) : null}
         </div>
       ) : (
-        <div className="relative flex aspect-[16/10] items-end overflow-hidden bg-gradient-to-br from-navy via-[#14325c] to-royal px-5 py-5">
+        <div className="relative flex aspect-[16/10] items-end overflow-hidden bg-gradient-to-br from-navy via-[#0d3249] to-royal px-5 py-5">
           <div className="pointer-events-none absolute inset-0 circuit-grid opacity-25" />
           <Image
             src="/software/branding/logo-mark.png"

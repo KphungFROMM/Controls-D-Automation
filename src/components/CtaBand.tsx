@@ -19,8 +19,9 @@ export function CtaBand({
   return (
     <section className="section pt-0">
       <Reveal>
-        <div className="site-wrap overflow-hidden rounded-xl bg-gradient-to-br from-navy via-[#14325c] to-royal px-6 py-10 text-white sm:px-10">
-          <div className="max-w-2xl">
+        <div className="site-wrap relative overflow-hidden rounded-xl border-t-2 border-sun bg-gradient-to-br from-navy via-[#0d3249] to-royal px-6 py-10 text-white shadow-[0_20px_50px_rgba(8,26,43,0.18)] sm:px-10">
+          <div className="pointer-events-none absolute inset-0 circuit-grid opacity-20" />
+          <div className="relative max-w-2xl">
             <h2 className="text-3xl text-white sm:text-4xl">{title}</h2>
             <p className="mt-3 text-base text-silver">{body}</p>
             <div className="mt-6 flex flex-wrap gap-3">

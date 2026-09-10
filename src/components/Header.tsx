@@ -11,10 +11,6 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
@@ -29,10 +25,10 @@ export function Header() {
   const links = [{ href: "/", label: "Home" }, ...navLinks];
 
   return (
-    <header className="nav-enter sticky top-0 z-50 border-b border-silver/60 bg-white/95 shadow-[0_1px_0_rgba(11,31,58,0.04)] backdrop-blur-md">
-      <div className="border-b border-silver/40 bg-navy text-white">
+    <header className="nav-enter sticky top-0 z-50 border-b border-silver/70 bg-white/95 shadow-[0_1px_0_rgba(8,26,43,0.08)] backdrop-blur-md">
+      <div className="border-b border-silver/20 border-t-2 border-t-sun bg-navy text-white">
         <div className="site-wrap flex flex-wrap items-center justify-between gap-2 py-1.5 text-xs sm:text-sm">
-          <p className="text-silver">PLC · HMI · SCADA · Rockwell · GE · Keyence</p>
+          <p className="text-silver">PLC · HMI · SCADA <span className="text-circuit">/</span> Rockwell · GE · Keyence</p>
           <div className="flex flex-wrap items-center gap-4 text-white/90">
             <a href={`tel:${site.contact.phone}`} className="hover:text-white">
               {site.contact.phone}
@@ -44,20 +40,20 @@ export function Header() {
         </div>
       </div>
 
-      <div className="site-wrap flex items-center gap-2 py-2.5 md:gap-3 lg:py-3">
+      <div className="site-wrap flex items-center gap-2 py-2 md:gap-3 lg:py-2.5">
         <Link href="/" className="flex shrink-0 items-center" onClick={() => setOpen(false)}>
           <Image
-            src="/branding/logo.png"
+            src="/branding/logo.svg"
             alt={`${site.name} logo`}
-            width={420}
-            height={140}
-            className="h-16 w-auto sm:h-[4.5rem] lg:h-20"
+            width={1040}
+            height={235}
+            className="h-12 w-auto sm:h-14 lg:h-16"
             priority
           />
         </Link>
 
         <nav
-          className="hidden min-w-0 flex-1 items-center justify-end lg:flex"
+          className="hidden min-w-0 flex-1 items-center justify-end xl:flex"
           aria-label="Primary"
         >
           <ul className="flex flex-wrap items-center justify-center gap-x-0.5 gap-y-1">
@@ -65,9 +61,9 @@ export function Header() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className={`inline-flex items-center rounded px-1.5 py-1.5 text-[0.78rem] font-semibold transition lg:px-2 lg:text-[0.82rem] ${
+                  className={`inline-flex items-center rounded px-1.5 py-1.5 text-[0.78rem] font-semibold transition xl:px-2 xl:text-[0.82rem] ${
                     isActive(link.href)
-                      ? "bg-mist text-navy"
+                      ? "bg-mist text-royal shadow-[inset_0_-2px_0_var(--circuit)]"
                       : "text-navy/75 hover:bg-mist hover:text-navy"
                   }`}
                 >
@@ -78,16 +74,16 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="ml-auto flex shrink-0 items-center gap-2 lg:ml-2">
+        <div className="ml-auto flex shrink-0 items-center gap-2 xl:ml-2">
           <Link
             href="/quote"
-            className="btn btn-primary hidden px-3 py-2 text-xs whitespace-nowrap sm:inline-flex lg:px-3.5 lg:py-2.5 lg:text-sm"
+            className="btn btn-primary header-quote px-3 py-2 text-xs whitespace-nowrap xl:px-3.5 xl:py-2.5 xl:text-sm"
           >
             Request a quote
           </Link>
           <button
             type="button"
-            className="inline-flex items-center justify-center rounded border border-navy/20 px-3 py-2 text-sm font-semibold text-navy lg:hidden"
+            className="inline-flex items-center justify-center rounded border border-navy/20 px-3 py-2 text-sm font-semibold text-navy xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((value) => !value)}
@@ -100,7 +96,7 @@ export function Header() {
       {open ? (
         <div
           id="mobile-nav"
-          className="max-h-[calc(100vh-8rem)] overflow-y-auto border-t border-silver/60 bg-white lg:hidden"
+          className="max-h-[calc(100vh-8rem)] overflow-y-auto border-t border-silver/60 bg-white xl:hidden"
         >
           <nav className="site-wrap flex flex-col py-2" aria-label="Mobile">
             {links.map((link) => (

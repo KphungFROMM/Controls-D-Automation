@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Partners",
   description:
-    "Solution partnerships with OEMs, panel shops, software vendors, and field teams—Controls D Automation.",
+    "Solution partnerships with OEMs, panel shops, software vendors, and field teams—Controls D. Automation.",
 };
 
 export default function PartnersPage() {
@@ -17,7 +17,7 @@ export default function PartnersPage() {
       <PageHero
         eyebrow="Partners"
         title="Build stronger solutions together"
-        lede="Controls D Automation collaborates with complementary companies to deliver complete automation outcomes—controls engineering paired with fabrication, OEM equipment, software, or field coverage."
+        lede="Controls D. Automation collaborates with complementary companies to deliver complete automation outcomes—controls engineering paired with fabrication, OEM equipment, software, or field coverage."
       />
 
       <section className="section">

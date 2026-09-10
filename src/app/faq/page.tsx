@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Frequently asked questions about PLC, HMI, SCADA, integration, commissioning, and support from Controls D Automation.",
+    "Frequently asked questions about PLC, HMI, SCADA, integration, commissioning, and support from Controls D. Automation.",
 };
 
 export default function FaqPage() {

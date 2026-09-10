@@ -1,0 +1,19 @@
+{
+  "concept": "Horizon D.",
+  "positioning": "Professional automation with an adventure spirit",
+  "colors": {
+    "deepSea": "#081A2B",
+    "voyage": "#146C94",
+    "horizon": "#39B8C8",
+    "sun": "#D7A23A",
+    "steel": "#75838E",
+    "sail": "#F5F1E8",
+    "white": "#FFFFFF",
+    "black": "#111417"
+  },
+  "typography": {
+    "display": "Bahnschrift SemiBold outlined in SVG masters",
+    "body": "Arial"
+  },
+  "originalArtwork": true
+}

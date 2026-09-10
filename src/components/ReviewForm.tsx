@@ -83,7 +83,7 @@ export function ReviewForm({
       <div>
         <h3 className="text-2xl">Share your feedback</h3>
         <p className="mt-2 text-sm text-muted">
-          Ratings and comments help future customers understand what working with Controls D Automation is like.
+          Ratings and comments help future customers understand what working with Controls D. Automation is like.
         </p>
       </div>
 

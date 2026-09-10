@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { useMemo, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
 import { formatUsd, pricingSkus } from "@content/software";
 
@@ -31,16 +31,13 @@ export function LicenseRequestForm() {
     return pricingSkus.some((sku) => sku.id === value) ? value : pricingSkus[0]?.id ?? "";
   }, [searchParams]);
 
-  const [form, setForm] = useState<FormState>({ ...initial, sku: defaultSku });
+  const [form, setForm] = useState<FormState>(initial);
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [serverMessage, setServerMessage] = useState("");
 
-  useEffect(() => {
-    setForm((prev) => (prev.sku === defaultSku ? prev : { ...prev, sku: defaultSku }));
-  }, [defaultSku]);
-
-  const selected = pricingSkus.find((sku) => sku.id === form.sku);
+  const effectiveSku = form.sku || defaultSku;
+  const selected = pricingSkus.find((sku) => sku.id === effectiveSku);
 
   function validate(values: FormState) {
     const next: Partial<Record<keyof FormState, string>> = {};
@@ -59,7 +56,8 @@ export function LicenseRequestForm() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault();
-    const nextErrors = validate(form);
+    const values = { ...form, sku: effectiveSku };
+    const nextErrors = validate(values);
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
@@ -70,7 +68,7 @@ export function LicenseRequestForm() {
       const response = await fetch("/api/license-request", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify(values),
       });
       const data = (await response.json()) as { message?: string };
       if (!response.ok) {
@@ -78,7 +76,7 @@ export function LicenseRequestForm() {
       }
       setStatus("success");
       setServerMessage(data.message || "Request received.");
-      setForm({ ...initial, sku: defaultSku });
+      setForm(initial);
     } catch (error) {
       setStatus("error");
       setServerMessage(
@@ -177,7 +175,7 @@ export function LicenseRequestForm() {
         <select
           id="license-sku"
           className="select"
-          value={form.sku}
+          value={effectiveSku}
           onChange={(e) => setForm((prev) => ({ ...prev, sku: e.target.value }))}
         >
           {pricingSkus.map((sku) => (

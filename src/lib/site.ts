@@ -1,9 +1,9 @@
 export const site = {
-  name: "Controls D Automation",
+  name: "Controls D. Automation",
   owner: "Derick Montes",
-  tagline: "PLC, HMI, and SCADA systems engineered for uptime.",
+  tagline: "Control today. Automate tomorrow.",
   description:
-    "Controls D Automation delivers PLC, HMI, and SCADA development, updates, and migrations—with deep expertise in Rockwell Automation, GE, and Keyence.",
+    "Controls D. Automation delivers PLC, HMI, and SCADA development, updates, and migrations—with deep expertise in Rockwell Automation, GE, and Keyence.",
   contact: {
     phone: "(484) 951-4997",
     email: "derick.montes@controlsdautomation.com",

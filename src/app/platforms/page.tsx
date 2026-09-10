@@ -16,7 +16,7 @@ export default function PlatformsPage() {
       <PageHero
         eyebrow="Platforms"
         title="Deep experience where your plant already runs"
-        lede="Controls D Automation supports Rockwell Automation, GE, and Keyence environments—plus mixed-vendor sites that need practical integration, not forced rip-and-replace."
+        lede="Controls D. Automation supports Rockwell Automation, GE, and Keyence environments—plus mixed-vendor sites that need practical integration, not forced rip-and-replace."
       />
 
       <section className="section">

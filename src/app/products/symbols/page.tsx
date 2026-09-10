@@ -107,7 +107,7 @@ export default function KonnectSymbolsPage() {
 
             <Reveal delay={100}>
               <article>
-                <h2 className="text-2xl">From Controls D Automation</h2>
+                <h2 className="text-2xl">From Controls D. Automation</h2>
                 <p className="mt-3 text-muted">{konnectSymbols.description}</p>
                 <p className="mt-3 text-sm text-muted">
                   Pair it with Konnect commissioning tools and on-prem OEE when your project needs
@@ -157,7 +157,7 @@ export default function KonnectSymbolsPage() {
 
       <CtaBand
         title="Need HMI standards and commissioning help?"
-        body="Controls D Automation builds PLC, HMI, and SCADA systems—and ships Konnect tools your team can keep using after handover."
+        body="Controls D. Automation builds PLC, HMI, and SCADA systems—and ships Konnect tools your team can keep using after handover."
         primaryHref="/contact"
         primaryLabel="Request a consultation"
         secondaryHref="/products/software"

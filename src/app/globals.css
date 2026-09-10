@@ -1,15 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --navy: #0b1f3a;
-  --royal: #1e4b8c;
-  --circuit: #3d7cc9;
-  --steel: #8a96a8;
-  --silver: #c8d0dc;
-  --mist: #eef2f7;
-  --paper: #f7f9fc;
-  --ink: #142033;
-  --muted: #5a6578;
+  --navy: #081a2b;
+  --royal: #146c94;
+  --circuit: #39b8c8;
+  --sun: #d7a23a;
+  --steel: #75838e;
+  --silver: #d7e1e5;
+  --mist: #edf4f5;
+  --paper: #f5f1e8;
+  --ink: #102536;
+  --muted: #5d6c76;
   --success: #1f6b4a;
   --background: var(--paper);
   --foreground: var(--ink);
@@ -21,6 +22,7 @@
   --color-navy: var(--navy);
   --color-royal: var(--royal);
   --color-circuit: var(--circuit);
+  --color-sun: var(--sun);
   --color-steel: var(--steel);
   --color-silver: var(--silver);
   --color-mist: var(--mist);
@@ -45,6 +47,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-body), system-ui, sans-serif;
   line-height: 1.6;
+  background-image: linear-gradient(180deg, #ffffff 0, var(--paper) 34rem, #ffffff 100%);
 }
 
 h1,
@@ -80,22 +83,33 @@ a {
 
 .atmosphere {
   background:
-    radial-gradient(1200px 500px at 10% -10%, color-mix(in srgb, var(--circuit) 22%, transparent), transparent 60%),
-    radial-gradient(900px 420px at 90% 0%, color-mix(in srgb, var(--silver) 55%, transparent), transparent 55%),
-    linear-gradient(180deg, #f4f7fb 0%, var(--paper) 45%, #ffffff 100%);
+    radial-gradient(900px 440px at 8% -12%, color-mix(in srgb, var(--circuit) 20%, transparent), transparent 62%),
+    radial-gradient(760px 360px at 92% 8%, color-mix(in srgb, var(--sun) 13%, transparent), transparent 58%),
+    linear-gradient(180deg, #f8fbfb 0%, var(--paper) 55%, #ffffff 100%);
 }
 
 .circuit-grid {
   background-image:
-    linear-gradient(color-mix(in srgb, var(--royal) 8%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--royal) 8%, transparent) 1px, transparent 1px);
-  background-size: 48px 48px;
+    linear-gradient(color-mix(in srgb, var(--circuit) 10%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--circuit) 10%, transparent) 1px, transparent 1px);
+  background-size: 56px 56px;
   mask-image: linear-gradient(180deg, black, transparent 85%);
+}
+
+.horizon-field {
+  background:
+    radial-gradient(900px 430px at 12% 0%, color-mix(in srgb, var(--circuit) 24%, transparent), transparent 66%),
+    radial-gradient(700px 360px at 88% 100%, color-mix(in srgb, var(--royal) 32%, transparent), transparent 65%);
+}
+
+.brand-frame {
+  border-color: color-mix(in srgb, var(--circuit) 42%, white);
+  box-shadow: 0 22px 50px color-mix(in srgb, var(--navy) 32%, transparent);
 }
 
 .metallic-panel {
   background:
-    linear-gradient(145deg, #ffffff 0%, #eef2f7 45%, #dce3ee 100%);
+    linear-gradient(145deg, #ffffff 0%, #f3f7f7 48%, #e1ebed 100%);
   border: 1px solid color-mix(in srgb, var(--silver) 70%, white);
 }
 
@@ -104,7 +118,7 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 0.35rem;
+  border-radius: 0.6rem;
   padding: 0.85rem 1.35rem;
   font-weight: 600;
   transition:
@@ -119,13 +133,24 @@ a {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--royal), var(--navy));
+  background: linear-gradient(135deg, var(--royal), var(--navy) 76%);
   color: white;
-  box-shadow: 0 10px 24px color-mix(in srgb, var(--royal) 28%, transparent);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--royal) 34%, transparent);
+  border-top: 2px solid color-mix(in srgb, var(--circuit) 76%, white);
 }
 
 .btn-primary:hover {
   box-shadow: 0 14px 28px color-mix(in srgb, var(--royal) 36%, transparent);
+}
+
+.header-quote {
+  display: none;
+}
+
+@media (min-width: 40rem) {
+  .header-quote {
+    display: inline-flex;
+  }
 }
 
 .btn-secondary {
@@ -157,6 +182,8 @@ a {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--royal);
+  border-left: 3px solid var(--sun);
+  padding-left: 0.65rem;
 }
 
 .lede {

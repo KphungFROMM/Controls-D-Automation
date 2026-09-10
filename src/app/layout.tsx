@@ -8,7 +8,7 @@ import "./globals.css";
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0b1f3a",
+  themeColor: "#081a2b",
 };
 
 const display = Space_Grotesk({
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: site.name,
     description: site.description,
-    images: [{ url: "/branding/logo.png", width: 1200, height: 630, alt: site.name }],
+    images: [{ url: "/branding/logo.png", width: 1600, height: 362, alt: site.name }],
     type: "website",
   },
   metadataBase: new URL("https://controls-d-automation.vercel.app"),

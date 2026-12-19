@@ -1,16 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { industries } from "@content/industries";
-import { getFeaturedProjects } from "@content/projects";
-import { getApprovedReviews, getAverageRating } from "@content/reviews";
-import { softwareSuite } from "@content/software";
-import { konnectSymbols } from "@content/symbols";
 import { services } from "@content/services";
 import { CtaBand } from "@/components/CtaBand";
 import { PlatformCarousel } from "@/components/PlatformCarousel";
-import { ProjectCard } from "@/components/ProjectCard";
 import { Reveal } from "@/components/Reveal";
-import { StarRating } from "@/components/StarRating";
 import { StatsCounter } from "@/components/StatsCounter";
 
 const whyChooseUs = [
@@ -59,9 +53,6 @@ const homeStats = [
 ];
 
 export default function HomePage() {
-  const featured = getFeaturedProjects().slice(0, 3);
-  const approvedReviews = getApprovedReviews();
-  const average = getAverageRating(approvedReviews);
   const homeServices = services.slice(0, 6);
 
   return (
@@ -189,113 +180,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section pt-0">
-        <div className="site-wrap space-y-5">
-          <Reveal>
-            <div className="overflow-hidden rounded-xl border border-silver/70 bg-white shadow-[0_14px_40px_rgba(11,31,58,0.06)]">
-              <div className="grid gap-0 lg:grid-cols-[1.05fr_0.95fr]">
-                <div className="p-6 sm:p-8">
-                  <div className="flex items-center gap-3">
-                    <Image
-                      src="/software/branding/logo-mark.png"
-                      alt=""
-                      width={36}
-                      height={36}
-                      className="h-9 w-9 object-contain"
-                    />
-                    <p className="eyebrow mt-0">Products</p>
-                  </div>
-                  <h2 className="mt-3 text-3xl sm:text-4xl">{konnectSymbols.name}</h2>
-                  <p className="mt-3 max-w-2xl text-muted">{konnectSymbols.tagline}</p>
-                  <p className="mt-3 max-w-2xl text-sm text-navy/80">{konnectSymbols.summary}</p>
-                  <div className="mt-6 flex flex-wrap gap-3">
-                    <a
-                      href={konnectSymbols.url}
-                      className="btn btn-primary"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      Visit KonnectSymbols
-                    </a>
-                    <Link href="/products/symbols" className="btn btn-secondary">
-                      Learn more
-                    </Link>
-                  </div>
-                </div>
-                <div className="relative min-h-56 bg-mist lg:min-h-full">
-                  <Image
-                    src={konnectSymbols.screenshot.src}
-                    alt={konnectSymbols.screenshot.alt}
-                    fill
-                    className="object-cover object-top"
-                    sizes="(max-width: 1024px) 100vw, 45vw"
-                  />
-                </div>
-              </div>
-            </div>
-          </Reveal>
-
-          <Reveal delay={60}>
-            <div className="overflow-hidden rounded-xl border border-silver/70 bg-white shadow-[0_14px_40px_rgba(11,31,58,0.06)]">
-              <div className="grid gap-0 lg:grid-cols-[1.15fr_0.85fr]">
-                <div className="p-6 sm:p-8">
-                  <p className="eyebrow">Also from Konnect</p>
-                  <h2 className="mt-3 text-3xl sm:text-4xl">{softwareSuite.name}</h2>
-                  <p className="mt-3 max-w-2xl text-muted">{softwareSuite.tagline}</p>
-                  <p className="mt-3 max-w-2xl text-sm text-navy/80">
-                    Download BootP and NetworkScan Free forever, trial ModbusTools, PIDTuner, and
-                    on-prem OEE—then license Full seats when your plant is ready. Edge and Reports are
-                    coming soon.
-                  </p>
-                  <div className="mt-6 flex flex-wrap gap-3">
-                    <Link href="/products/software" className="btn btn-primary">
-                      Explore software
-                    </Link>
-                    <Link href="/products/software/pricing" className="btn btn-secondary">
-                      View pricing
-                    </Link>
-                  </div>
-                </div>
-                <div className="relative flex min-h-64 flex-col justify-between overflow-hidden bg-gradient-to-br from-navy via-[#0d3249] to-royal px-6 py-8 text-white lg:min-h-full">
-                  <div className="pointer-events-none absolute inset-0 circuit-grid opacity-25" />
-                  <div className="relative">
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-silver">
-                      In the suite
-                    </p>
-                    <p className="mt-3 max-w-xs text-xl font-semibold leading-snug text-white sm:text-2xl">
-                      Commissioning tools and on-prem plant software
-                    </p>
-                  </div>
-                  <ul className="relative mt-8 grid grid-cols-2 gap-2 text-sm">
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      BootP
-                    </li>
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      NetworkScan
-                    </li>
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      ModbusTools
-                    </li>
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      PIDTuner
-                    </li>
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      OEE
-                    </li>
-                    <li className="rounded-md border border-white/15 bg-white/5 px-3 py-2 font-medium">
-                      Edge{" "}
-                      <span className="block text-[10px] uppercase tracking-[0.12em] text-silver/80">
-                        Coming soon
-                      </span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
       <section className="section atmosphere">
         <div className="site-wrap grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <Reveal>
@@ -397,71 +281,6 @@ export default function HomePage() {
           <Link href="/platforms" className="text-sm font-semibold text-silver hover:text-white">
             Platform details →
           </Link>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-wrap">
-          <Reveal>
-            <div className="flex flex-wrap items-end justify-between gap-4">
-              <div>
-                <p className="eyebrow">Featured work</p>
-                <h2 className="mt-3 text-3xl sm:text-4xl">Recent projects</h2>
-                <p className="lede mt-3">
-                  Project summaries illustrating typical scope, platforms, and outcomes.
-                </p>
-              </div>
-              <Link href="/projects" className="text-sm font-semibold text-royal hover:underline">
-                Browse all projects →
-              </Link>
-            </div>
-          </Reveal>
-          <div className="mt-8 grid gap-5 lg:grid-cols-3">
-            {featured.map((project, index) => (
-              <Reveal key={project.slug} delay={index * 80}>
-                <ProjectCard project={project} />
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section pt-0">
-        <div className="site-wrap">
-          <Reveal>
-            <div className="metallic-panel rounded-xl p-6 sm:p-8">
-              <div className="flex flex-wrap items-center justify-between gap-4">
-                <div>
-                  <p className="eyebrow">Client feedback</p>
-                  <h2 className="mt-3 text-3xl">Trusted by plant and operations teams</h2>
-                </div>
-                <div className="text-right">
-                  <div className="flex items-center justify-end gap-2">
-                    <StarRating rating={average} size="lg" />
-                    <span className="text-2xl font-semibold text-navy">{average.toFixed(1)}</span>
-                  </div>
-                  <p className="mt-1 text-sm text-muted">
-                    Based on {approvedReviews.length} reviews
-                  </p>
-                </div>
-              </div>
-              <div className="mt-8 grid gap-5 md:grid-cols-3">
-                {approvedReviews.slice(0, 3).map((review) => (
-                  <blockquote key={review.id} className="border-l-2 border-royal/60 pl-4">
-                    <StarRating rating={review.rating} size="sm" />
-                    <p className="mt-2 text-sm text-muted">&ldquo;{review.comment}&rdquo;</p>
-                    <footer className="mt-3 text-sm font-semibold text-navy">
-                      {review.name}
-                      {review.company ? ` · ${review.company}` : ""}
-                    </footer>
-                  </blockquote>
-                ))}
-              </div>
-              <Link href="/reviews" className="mt-6 inline-flex text-sm font-semibold text-royal hover:underline">
-                Read all reviews →
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 

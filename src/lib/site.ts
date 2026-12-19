@@ -15,12 +15,9 @@ export const site = {
 
 export const navLinks = [
   { href: "/services", label: "Services" },
-  { href: "/products", label: "Products" },
   { href: "/platforms", label: "Platforms" },
   { href: "/industries", label: "Industries" },
   { href: "/partners", label: "Partners" },
-  { href: "/projects", label: "Projects" },
-  { href: "/reviews", label: "Reviews" },
   { href: "/faq", label: "FAQ" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

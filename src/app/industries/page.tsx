@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { industries } from "@content/industries";
-import { getProjectsByIndustry } from "@content/projects";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
@@ -25,7 +24,6 @@ export default function IndustriesPage() {
       <section className="section">
         <div className="site-wrap grid gap-6 md:grid-cols-2">
           {industries.map((industry, index) => {
-            const related = getProjectsByIndustry(industry.slug);
             return (
               <Reveal key={industry.slug} delay={index * 50}>
                 <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-silver/70 bg-white">
@@ -63,25 +61,6 @@ export default function IndustriesPage() {
                     >
                       View industry details →
                     </Link>
-                    {related.length > 0 ? (
-                      <div className="mt-auto border-t border-mist pt-4">
-                        <p className="text-xs font-semibold uppercase tracking-[0.12em] text-steel">
-                          Related projects
-                        </p>
-                        <ul className="mt-2 space-y-1">
-                          {related.map((project) => (
-                            <li key={project.slug}>
-                              <Link
-                                href={`/projects/${project.slug}`}
-                                className="text-sm font-medium text-royal hover:underline"
-                              >
-                                {project.title}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    ) : null}
                   </div>
                 </article>
               </Reveal>

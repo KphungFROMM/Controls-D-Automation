@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustryBySlug, industries } from "@content/industries";
-import { getProjectsByIndustry } from "@content/projects";
 import { getServiceBySlug } from "@content/services";
 import { CtaBand } from "@/components/CtaBand";
 import { Reveal } from "@/components/Reveal";
@@ -34,7 +33,6 @@ export default async function IndustryDetailPage({ params }: Props) {
   const relatedServices = industry.services
     .map((serviceSlug) => getServiceBySlug(serviceSlug))
     .filter((item): item is NonNullable<typeof item> => Boolean(item));
-  const relatedProjects = getProjectsByIndustry(industry.slug);
 
   return (
     <>
@@ -118,30 +116,6 @@ export default async function IndustryDetailPage({ params }: Props) {
           </Reveal>
         </div>
       </section>
-
-      {relatedProjects.length > 0 ? (
-        <section className="border-y border-silver/60 bg-white">
-          <div className="site-wrap py-14">
-            <Reveal>
-              <p className="eyebrow">Work in this industry</p>
-              <h2 className="mt-3 text-3xl">Related projects</h2>
-            </Reveal>
-            <div className="mt-8 grid gap-4 md:grid-cols-2">
-              {relatedProjects.map((project, index) => (
-                <Reveal key={project.slug} delay={index * 60}>
-                  <Link
-                    href={`/projects/${project.slug}`}
-                    className="block border-l-2 border-royal/60 pl-4 transition-colors hover:border-royal"
-                  >
-                    <h3 className="text-lg">{project.title}</h3>
-                    <p className="mt-2 text-sm text-muted">{project.summary}</p>
-                  </Link>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
-      ) : null}
 
       <CtaBand
         title="Discuss your facility’s control systems"

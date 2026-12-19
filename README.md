@@ -27,9 +27,6 @@ npm start
 - `/industries` Industries listing
 - `/industries/[slug]` Industry detail
 - `/partners` Partners
-- `/projects` Project case-study blog
-- `/projects/[slug]` Individual project (challenge, solution, process, metrics, results)
-- `/reviews` Ratings & feedback
 - `/faq` Frequently asked questions
 - `/quote` Request a quote / consultation
 - `/about` About
@@ -52,24 +49,15 @@ Logo lives at `public/branding/logo.png` (copied from `Company Branding.png`).
 2. Add an industry with `slug`, `name`, `summary`, `overview`, `focus`, `outcomes`, `challenges`, `systems`, `services`, `image`, and `imageAlt`.
 3. Service slugs must match `content/services.ts`.
 
-## How to add a project
-
-1. Open `content/projects.ts`.
-2. Add a new object to the `projects` array with a unique `slug`, title, summary, date, industry slug, platforms, challenge, solution, results, and optionally `process`, `metrics`, and `services`.
-3. Set `featured: true` if it should appear on the home page.
-4. Industry slugs must match an entry in `content/industries.ts` (for example `manufacturing`, `packaging`).
-
 ## How to add a partner
 
 1. Open `content/partners.ts`.
 2. Add a partner object (`slug`, `name`, `category`, `summary`, `status`).
 3. Replace “Logo TBD” placeholders on the Partners page later with real logo images under `public/partners/` when available.
 
-## How to manage reviews
+## Form submissions
 
-- Seed / editorial reviews: edit `content/reviews.ts`.
-- Visitor submissions: use the form on `/reviews`. Submissions are saved to `data/review-submissions.json` when the site runs locally.
-- Contact and quote form submissions are saved to `data/contact-submissions.json`.
+- Contact and quote form submissions are saved to `data/contact-submissions.json` when the site runs locally.
 
 For production hosting, wire these API routes to email or a database — filesystem writes may not persist on serverless hosts.
 
